@@ -116,12 +116,13 @@ fig*
 *.err
 *.out
 scratch
-/tests/
 
 
 /*
 /*/
 !/src/
+!/tests/
+/tests/*.mp4
 !/env/
 !/docs/
 !/*.toml
